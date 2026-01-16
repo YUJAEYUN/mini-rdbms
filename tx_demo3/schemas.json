@@ -1,0 +1,20 @@
+{
+  "orders": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "primary_key": true
+      },
+      {
+        "name": "product",
+        "type": "TEXT"
+      },
+      {
+        "name": "amount",
+        "type": "INTEGER"
+      }
+    ],
+    "primary_key": "id"
+  }
+}

@@ -1,0 +1,7 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548199.446548}
+{"lsn": 2, "tx_id": 1, "type": "INSERT", "data": {"table": "products", "record": {"id": 1, "name": "Laptop", "stock": 10}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548199.4467452}
+{"lsn": 3, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548199.4468212}
+{"lsn": 4, "tx_id": 2, "type": "BEGIN", "data": {}, "timestamp": 1768548199.446932}
+{"lsn": 5, "tx_id": 2, "type": "UPDATE", "data": {"table": "products", "page_id": 0, "slot_id": 0, "old_record": {"id": 1, "name": "Laptop", "stock": 10}, "new_record": {"id": 1, "name": "Laptop", "stock": 5}}, "timestamp": 1768548199.447018}
+{"lsn": 6, "tx_id": 2, "type": "COMMIT", "data": {}, "timestamp": 1768548199.4471722}
+{"lsn": 7, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548199.447371}

@@ -1,0 +1,25 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548175.17213}
+{"lsn": 2, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548175.1724129}
+{"lsn": 3, "tx_id": 2, "type": "BEGIN", "data": {}, "timestamp": 1768548175.172509}
+{"lsn": 4, "tx_id": 2, "type": "INSERT", "data": {"table": "employees", "record": {"id": 1, "name": "Alice", "department": "Engineering", "salary": 80000}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548175.172637}
+{"lsn": 5, "tx_id": 2, "type": "COMMIT", "data": {}, "timestamp": 1768548175.1726851}
+{"lsn": 6, "tx_id": 3, "type": "BEGIN", "data": {}, "timestamp": 1768548175.172768}
+{"lsn": 7, "tx_id": 3, "type": "INSERT", "data": {"table": "employees", "record": {"id": 2, "name": "Bob", "department": "Sales", "salary": 60000}, "page_id": 0, "slot_id": 1}, "timestamp": 1768548175.172843}
+{"lsn": 8, "tx_id": 3, "type": "COMMIT", "data": {}, "timestamp": 1768548175.172883}
+{"lsn": 9, "tx_id": 4, "type": "BEGIN", "data": {}, "timestamp": 1768548175.172958}
+{"lsn": 10, "tx_id": 4, "type": "INSERT", "data": {"table": "employees", "record": {"id": 3, "name": "Charlie", "department": "Engineering", "salary": 75000}, "page_id": 0, "slot_id": 2}, "timestamp": 1768548175.173027}
+{"lsn": 11, "tx_id": 4, "type": "COMMIT", "data": {}, "timestamp": 1768548175.173067}
+{"lsn": 12, "tx_id": 5, "type": "BEGIN", "data": {}, "timestamp": 1768548175.1731431}
+{"lsn": 13, "tx_id": 5, "type": "INSERT", "data": {"table": "employees", "record": {"id": 4, "name": "David", "department": "Marketing", "salary": 65000}, "page_id": 0, "slot_id": 3}, "timestamp": 1768548175.1732109}
+{"lsn": 14, "tx_id": 5, "type": "COMMIT", "data": {}, "timestamp": 1768548175.173249}
+{"lsn": 15, "tx_id": 6, "type": "BEGIN", "data": {}, "timestamp": 1768548175.173322}
+{"lsn": 16, "tx_id": 6, "type": "INSERT", "data": {"table": "employees", "record": {"id": 5, "name": "Eve", "department": "Engineering", "salary": 90000}, "page_id": 0, "slot_id": 4}, "timestamp": 1768548175.1734378}
+{"lsn": 17, "tx_id": 6, "type": "COMMIT", "data": {}, "timestamp": 1768548175.1734772}
+{"lsn": 18, "tx_id": 7, "type": "BEGIN", "data": {}, "timestamp": 1768548175.173751}
+{"lsn": 19, "tx_id": 7, "type": "UPDATE", "data": {"table": "employees", "page_id": 0, "slot_id": 2, "old_record": {"id": 3, "name": "Charlie", "department": "Engineering", "salary": 75000}, "new_record": {"id": 3, "name": "Charlie", "department": "Engineering", "salary": 85000}}, "timestamp": 1768548175.173804}
+{"lsn": 20, "tx_id": 7, "type": "COMMIT", "data": {}, "timestamp": 1768548175.173882}
+{"lsn": 21, "tx_id": 8, "type": "BEGIN", "data": {}, "timestamp": 1768548175.173988}
+{"lsn": 22, "tx_id": 8, "type": "DELETE", "data": {"table": "employees", "page_id": 0, "slot_id": 1, "old_record": {"id": 2, "name": "Bob", "department": "Sales", "salary": 60000}}, "timestamp": 1768548175.174041}
+{"lsn": 23, "tx_id": 8, "type": "COMMIT", "data": {}, "timestamp": 1768548175.174127}
+{"lsn": 24, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548175.174297}
+{"lsn": 25, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548175.174958}

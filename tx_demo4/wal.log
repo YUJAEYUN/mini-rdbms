@@ -1,0 +1,9 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548199.4489799}
+{"lsn": 2, "tx_id": 1, "type": "INSERT", "data": {"table": "accounts", "record": {"id": 1, "name": "Alice", "balance": 1000}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548199.449179}
+{"lsn": 3, "tx_id": 1, "type": "INSERT", "data": {"table": "accounts", "record": {"id": 2, "name": "Bob", "balance": 1000}, "page_id": 0, "slot_id": 1}, "timestamp": 1768548199.449304}
+{"lsn": 4, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548199.449368}
+{"lsn": 5, "tx_id": 2, "type": "BEGIN", "data": {}, "timestamp": 1768548199.449462}
+{"lsn": 6, "tx_id": 2, "type": "UPDATE", "data": {"table": "accounts", "page_id": 0, "slot_id": 0, "old_record": {"id": 1, "name": "Alice", "balance": 1000}, "new_record": {"id": 1, "name": "Alice", "balance": 700}}, "timestamp": 1768548199.449549}
+{"lsn": 7, "tx_id": 2, "type": "UPDATE", "data": {"table": "accounts", "page_id": 0, "slot_id": 1, "old_record": {"id": 2, "name": "Bob", "balance": 1000}, "new_record": {"id": 2, "name": "Bob", "balance": 1300}}, "timestamp": 1768548199.4496682}
+{"lsn": 8, "tx_id": 2, "type": "COMMIT", "data": {}, "timestamp": 1768548199.449764}
+{"lsn": 9, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548199.449934}

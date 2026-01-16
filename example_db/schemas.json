@@ -1,0 +1,24 @@
+{
+  "employees": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "primary_key": true
+      },
+      {
+        "name": "name",
+        "type": "TEXT"
+      },
+      {
+        "name": "department",
+        "type": "TEXT"
+      },
+      {
+        "name": "salary",
+        "type": "INTEGER"
+      }
+    ],
+    "primary_key": "id"
+  }
+}

@@ -1,0 +1,6 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548199.447691}
+{"lsn": 2, "tx_id": 1, "type": "INSERT", "data": {"table": "orders", "record": {"id": 1, "product": "Book", "amount": 50}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548199.4478889}
+{"lsn": 3, "tx_id": 1, "type": "INSERT", "data": {"table": "orders", "record": {"id": 2, "product": "Pen", "amount": 10}, "page_id": 0, "slot_id": 1}, "timestamp": 1768548199.448019}
+{"lsn": 4, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548199.448087}
+{"lsn": 5, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548199.448267}
+{"lsn": 6, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548199.448674}

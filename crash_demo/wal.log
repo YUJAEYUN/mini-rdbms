@@ -1,0 +1,8 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548061.699436}
+{"lsn": 2, "tx_id": 1, "type": "INSERT", "data": {"table": "users", "record": {"id": 1, "name": "Alice", "status": "active"}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548061.699863}
+{"lsn": 3, "tx_id": 1, "type": "INSERT", "data": {"table": "users", "record": {"id": 2, "name": "Bob", "status": "active"}, "page_id": 0, "slot_id": 1}, "timestamp": 1768548061.70006}
+{"lsn": 4, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548061.700177}
+{"lsn": 5, "tx_id": 2, "type": "BEGIN", "data": {}, "timestamp": 1768548061.700265}
+{"lsn": 6, "tx_id": 2, "type": "INSERT", "data": {"table": "users", "record": {"id": 3, "name": "Charlie", "status": "pending"}, "page_id": 0, "slot_id": 2}, "timestamp": 1768548061.700418}
+{"lsn": 7, "tx_id": 2, "type": "UPDATE", "data": {"table": "users", "page_id": 0, "slot_id": 0, "old_record": {"id": 1, "name": "Alice", "status": "active"}, "new_record": {"id": 1, "name": "Alice", "status": "inactive"}}, "timestamp": 1768548061.700534}
+{"lsn": 8, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548061.7011158}

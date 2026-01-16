@@ -1,0 +1,4 @@
+{"lsn": 1, "tx_id": 1, "type": "BEGIN", "data": {}, "timestamp": 1768548061.701463}
+{"lsn": 2, "tx_id": 1, "type": "INSERT", "data": {"table": "products", "record": {"id": 1, "name": "Laptop", "price": 1000}, "page_id": 0, "slot_id": 0}, "timestamp": 1768548061.70167}
+{"lsn": 3, "tx_id": 1, "type": "COMMIT", "data": {}, "timestamp": 1768548061.701735}
+{"lsn": 4, "tx_id": 0, "type": "CHECKPOINT", "data": {"active_transactions": []}, "timestamp": 1768548061.702202}

@@ -1,0 +1,20 @@
+{
+  "products": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "primary_key": true
+      },
+      {
+        "name": "name",
+        "type": "TEXT"
+      },
+      {
+        "name": "price",
+        "type": "INTEGER"
+      }
+    ],
+    "primary_key": "id"
+  }
+}
